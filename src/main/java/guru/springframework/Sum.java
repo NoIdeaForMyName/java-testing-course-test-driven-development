@@ -2,8 +2,8 @@ package guru.springframework;
 
 public class Sum implements Expression {
 
-    public Expression augment;
-    public Expression addend;
+    public final Expression augment;
+    public final Expression addend;
 
     public Sum(Expression augment, Expression addend) {
         this.augment = augment;

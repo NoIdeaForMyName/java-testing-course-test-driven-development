@@ -2,7 +2,7 @@ package guru.springframework;
 
 public class Money implements Expression {
 
-    protected int amount;
+    protected final int amount;
     protected final String currency;
 
     public Money(int amount, String currency) {

@@ -20,8 +20,10 @@ public class MoneyTest {
 
     @Test
     void testDollarEquality() {
+        //noinspection EqualsWithItself
         assertEquals(Money.dollar(5), Money.dollar(5));
         assertNotEquals(Money.dollar(5), Money.dollar(8));
+        //noinspection EqualsWithItself
         assertEquals(Money.franc(5), Money.franc(5));
         assertNotEquals(Money.franc(5), Money.franc(8));
         assertNotEquals(Money.dollar(5), Money.franc(5));
